@@ -4,8 +4,8 @@
   "name": "City of Miami",
   "county": "Miami-Dade",
   "ok": true,
-  "items_raw": 0,
-  "items_dev": 0,
+  "items_raw": 429,
+  "items_dev": 39,
   "error": null
  },
  {
@@ -13,7 +13,7 @@
   "name": "Coral Gables",
   "county": "Miami-Dade",
   "ok": true,
-  "items_raw": 2168,
+  "items_raw": 2175,
   "items_dev": 48,
   "error": null
  },
@@ -40,7 +40,7 @@
   "name": "Miami Beach",
   "county": "Miami-Dade",
   "ok": true,
-  "items_raw": 1682,
+  "items_raw": 1683,
   "items_dev": 99,
   "error": null
  },
@@ -112,8 +112,8 @@
   "name": "Hollywood",
   "county": "Broward",
   "ok": true,
-  "items_raw": 1268,
-  "items_dev": 46,
+  "items_raw": 1159,
+  "items_dev": 45,
   "error": null
  },
  {
@@ -121,8 +121,8 @@
   "name": "Pembroke Pines",
   "county": "Broward",
   "ok": true,
-  "items_raw": 1473,
-  "items_dev": 33,
+  "items_raw": 1366,
+  "items_dev": 32,
   "error": null
  },
  {
@@ -130,7 +130,7 @@
   "name": "Miramar",
   "county": "Broward",
   "ok": true,
-  "items_raw": 586,
+  "items_raw": 530,
   "items_dev": 3,
   "error": null
  },
@@ -139,8 +139,8 @@
   "name": "Pompano Beach",
   "county": "Broward",
   "ok": true,
-  "items_raw": 882,
-  "items_dev": 42,
+  "items_raw": 877,
+  "items_dev": 41,
   "error": null
  },
  {
@@ -157,8 +157,8 @@
   "name": "Deerfield Beach",
   "county": "Broward",
   "ok": true,
-  "items_raw": 268,
-  "items_dev": 31,
+  "items_raw": 266,
+  "items_dev": 30,
   "error": null
  },
  {
@@ -184,7 +184,7 @@
   "name": "Delray Beach",
   "county": "Palm Beach",
   "ok": true,
-  "items_raw": 2132,
+  "items_raw": 2113,
   "items_dev": 66,
   "error": null
  },
@@ -193,8 +193,8 @@
   "name": "Wellington",
   "county": "Palm Beach",
   "ok": true,
-  "items_raw": 788,
-  "items_dev": 34,
+  "items_raw": 806,
+  "items_dev": 38,
   "error": null
  },
  {
@@ -202,7 +202,7 @@
   "name": "Jupiter",
   "county": "Palm Beach",
   "ok": true,
-  "items_raw": 224,
+  "items_raw": 219,
   "items_dev": 9,
   "error": null
  },
@@ -238,7 +238,7 @@
   "name": "Orange County",
   "county": "Orange",
   "ok": true,
-  "items_raw": 1561,
+  "items_raw": 1564,
   "items_dev": 60,
   "error": null
  },
@@ -247,8 +247,8 @@
   "name": "Seminole County",
   "county": "Seminole",
   "ok": true,
-  "items_raw": 1329,
-  "items_dev": 210,
+  "items_raw": 1302,
+  "items_dev": 208,
   "error": null
  },
  {
@@ -256,7 +256,7 @@
   "name": "Winter Park",
   "county": "Orange",
   "ok": true,
-  "items_raw": 267,
+  "items_raw": 244,
   "items_dev": 0,
   "error": null
  },
@@ -265,8 +265,8 @@
   "name": "Apopka",
   "county": "Orange",
   "ok": true,
-  "items_raw": 365,
-  "items_dev": 91,
+  "items_raw": 370,
+  "items_dev": 95,
   "error": null
  },
  {
@@ -292,7 +292,7 @@
   "name": "Lake County",
   "county": "Lake",
   "ok": true,
-  "items_raw": 297,
+  "items_raw": 290,
   "items_dev": 4,
   "error": null
  },
@@ -310,8 +310,8 @@
   "name": "City of Orlando",
   "county": "Orange",
   "ok": true,
-  "items_raw": 1050,
-  "items_dev": 32,
+  "items_raw": 1192,
+  "items_dev": 35,
   "error": null
  },
  {
@@ -329,7 +329,7 @@
   "county": "Hillsborough",
   "ok": true,
   "items_raw": 793,
-  "items_dev": 334,
+  "items_dev": 331,
   "error": null
  },
  {
@@ -346,8 +346,8 @@
   "name": "Clearwater",
   "county": "Pinellas",
   "ok": true,
-  "items_raw": 1664,
-  "items_dev": 82,
+  "items_raw": 1612,
+  "items_dev": 77,
   "error": null
  },
  {
@@ -355,8 +355,8 @@
   "name": "Pinellas Park",
   "county": "Pinellas",
   "ok": true,
-  "items_raw": 272,
-  "items_dev": 26,
+  "items_raw": 249,
+  "items_dev": 22,
   "error": null
  },
  {
@@ -364,7 +364,7 @@
   "name": "Polk County",
   "county": "Polk",
   "ok": true,
-  "items_raw": 2160,
+  "items_raw": 2129,
   "items_dev": 118,
   "error": null
  },
@@ -372,10 +372,10 @@
   "source_id": "hillsborough-dev-tracker",
   "name": "Hillsborough County Zoning Applications",
   "county": "Hillsborough",
-  "ok": true,
-  "items_raw": 150,
-  "items_dev": 87,
-  "error": null
+  "ok": false,
+  "items_raw": 0,
+  "items_dev": 0,
+  "error": "ReadTimeout: HTTPSConnectionPool(host='maps.hillsboroughcounty.org', port=443): Read timed out. (read timeout=20)"
  },
  {
   "source_id": "tampa",
@@ -383,7 +383,7 @@
   "county": "Hillsborough",
   "ok": true,
   "items_raw": 798,
-  "items_dev": 85,
+  "items_dev": 72,
   "error": null
  },
  {
