@@ -4,8 +4,8 @@
   "name": "City of Miami",
   "county": "Miami-Dade",
   "ok": true,
-  "items_raw": 429,
-  "items_dev": 39,
+  "items_raw": 377,
+  "items_dev": 32,
   "error": null
  },
  {
@@ -13,7 +13,7 @@
   "name": "Coral Gables",
   "county": "Miami-Dade",
   "ok": true,
-  "items_raw": 2175,
+  "items_raw": 2186,
   "items_dev": 48,
   "error": null
  },
@@ -40,8 +40,8 @@
   "name": "Miami Beach",
   "county": "Miami-Dade",
   "ok": true,
-  "items_raw": 1683,
-  "items_dev": 99,
+  "items_raw": 1852,
+  "items_dev": 110,
   "error": null
  },
  {
@@ -94,7 +94,7 @@
   "name": "Broward County",
   "county": "Broward",
   "ok": true,
-  "items_raw": 1118,
+  "items_raw": 1117,
   "items_dev": 46,
   "error": null
  },
@@ -103,7 +103,7 @@
   "name": "Fort Lauderdale",
   "county": "Broward",
   "ok": true,
-  "items_raw": 972,
+  "items_raw": 978,
   "items_dev": 25,
   "error": null
  },
@@ -121,7 +121,7 @@
   "name": "Pembroke Pines",
   "county": "Broward",
   "ok": true,
-  "items_raw": 1366,
+  "items_raw": 1367,
   "items_dev": 32,
   "error": null
  },
@@ -139,8 +139,8 @@
   "name": "Pompano Beach",
   "county": "Broward",
   "ok": true,
-  "items_raw": 877,
-  "items_dev": 41,
+  "items_raw": 931,
+  "items_dev": 43,
   "error": null
  },
  {
@@ -184,7 +184,7 @@
   "name": "Delray Beach",
   "county": "Palm Beach",
   "ok": true,
-  "items_raw": 2113,
+  "items_raw": 2136,
   "items_dev": 66,
   "error": null
  },
@@ -202,8 +202,8 @@
   "name": "Jupiter",
   "county": "Palm Beach",
   "ok": true,
-  "items_raw": 219,
-  "items_dev": 9,
+  "items_raw": 217,
+  "items_dev": 11,
   "error": null
  },
  {
@@ -229,7 +229,7 @@
   "name": "Royal Palm Beach",
   "county": "Palm Beach",
   "ok": true,
-  "items_raw": 85,
+  "items_raw": 87,
   "items_dev": 0,
   "error": null
  },
@@ -256,7 +256,7 @@
   "name": "Winter Park",
   "county": "Orange",
   "ok": true,
-  "items_raw": 244,
+  "items_raw": 253,
   "items_dev": 0,
   "error": null
  },
@@ -265,8 +265,8 @@
   "name": "Apopka",
   "county": "Orange",
   "ok": true,
-  "items_raw": 370,
-  "items_dev": 95,
+  "items_raw": 327,
+  "items_dev": 92,
   "error": null
  },
  {
@@ -274,8 +274,8 @@
   "name": "Kissimmee",
   "county": "Osceola",
   "ok": true,
-  "items_raw": 787,
-  "items_dev": 36,
+  "items_raw": 793,
+  "items_dev": 39,
   "error": null
  },
  {
@@ -310,7 +310,7 @@
   "name": "City of Orlando",
   "county": "Orange",
   "ok": true,
-  "items_raw": 1192,
+  "items_raw": 1193,
   "items_dev": 35,
   "error": null
  },
@@ -328,8 +328,8 @@
   "name": "Hillsborough County",
   "county": "Hillsborough",
   "ok": true,
-  "items_raw": 793,
-  "items_dev": 331,
+  "items_raw": 854,
+  "items_dev": 342,
   "error": null
  },
  {
@@ -337,7 +337,7 @@
   "name": "Pinellas County",
   "county": "Pinellas",
   "ok": true,
-  "items_raw": 1049,
+  "items_raw": 1041,
   "items_dev": 17,
   "error": null
  },
@@ -346,8 +346,8 @@
   "name": "Clearwater",
   "county": "Pinellas",
   "ok": true,
-  "items_raw": 1612,
-  "items_dev": 77,
+  "items_raw": 1668,
+  "items_dev": 80,
   "error": null
  },
  {
@@ -382,7 +382,7 @@
   "name": "City of Tampa",
   "county": "Hillsborough",
   "ok": true,
-  "items_raw": 798,
+  "items_raw": 789,
   "items_dev": 72,
   "error": null
  },
