@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-05T18:34:38+00:00",
+ "generated_at": "2026-12-06T18:24:11+00:00",
  "totals": {
   "sources_attempted": 44,
   "sources_ok": 43,
-  "projects_mapped": 851,
-  "projects_unmapped": 1017,
+  "projects_mapped": 854,
+  "projects_unmapped": 1006,
   "multifamily": 355,
-  "sites": 670,
+  "sites": 671,
   "mf_sites": 89,
   "upcoming_sites": 147
  },
@@ -27,7 +27,7 @@
    "upcoming": 6
   },
   "Orange": {
-   "sites": 54,
+   "sites": 55,
    "mf": 10,
    "upcoming": 4
   },
