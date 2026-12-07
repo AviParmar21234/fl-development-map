@@ -1,60 +1,50 @@
 {
- "generated_at": "2026-12-06T18:24:11+00:00",
+ "generated_at": "2026-12-07T23:17:42+00:00",
  "totals": {
   "sources_attempted": 44,
-  "sources_ok": 43,
-  "projects_mapped": 854,
-  "projects_unmapped": 1006,
-  "multifamily": 355,
-  "sites": 671,
-  "mf_sites": 89,
-  "upcoming_sites": 147
+  "sources_ok": 24,
+  "projects_mapped": 350,
+  "projects_unmapped": 478,
+  "multifamily": 202,
+  "sites": 246,
+  "mf_sites": 26,
+  "upcoming_sites": 112
  },
  "counties": {
   "Miami-Dade": {
-   "sites": 69,
-   "mf": 20,
-   "upcoming": 9
+   "sites": 37,
+   "mf": 14,
+   "upcoming": 12
   },
   "Broward": {
-   "sites": 95,
-   "mf": 24,
-   "upcoming": 8
+   "sites": 6,
+   "mf": 2,
+   "upcoming": 0
   },
   "Palm Beach": {
-   "sites": 45,
-   "mf": 14,
-   "upcoming": 6
+   "sites": 3,
+   "mf": 0,
+   "upcoming": 1
   },
   "Orange": {
-   "sites": 55,
-   "mf": 10,
+   "sites": 48,
+   "mf": 8,
    "upcoming": 4
-  },
-  "Seminole": {
-   "sites": 99,
-   "mf": 11,
-   "upcoming": 10
   },
   "Osceola": {
    "sites": 6,
    "mf": 0,
    "upcoming": 0
   },
-  "Hillsborough": {
-   "sites": 255,
-   "mf": 3,
-   "upcoming": 109
-  },
-  "Pinellas": {
-   "sites": 32,
-   "mf": 4,
+  "Seminole": {
+   "sites": 3,
+   "mf": 0,
    "upcoming": 0
   },
-  "Polk": {
-   "sites": 15,
-   "mf": 3,
-   "upcoming": 1
+  "Hillsborough": {
+   "sites": 143,
+   "mf": 2,
+   "upcoming": 95
   }
  }
 }
