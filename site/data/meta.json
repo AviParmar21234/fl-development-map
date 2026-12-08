@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-07T23:17:42+00:00",
+ "generated_at": "2026-12-08T21:46:26+00:00",
  "totals": {
   "sources_attempted": 44,
-  "sources_ok": 24,
-  "projects_mapped": 350,
-  "projects_unmapped": 478,
-  "multifamily": 202,
-  "sites": 246,
-  "mf_sites": 26,
-  "upcoming_sites": 112
+  "sources_ok": 23,
+  "projects_mapped": 261,
+  "projects_unmapped": 480,
+  "multifamily": 206,
+  "sites": 157,
+  "mf_sites": 28,
+  "upcoming_sites": 26
  },
  "counties": {
   "Miami-Dade": {
@@ -37,14 +37,14 @@
    "upcoming": 0
   },
   "Seminole": {
-   "sites": 3,
+   "sites": 2,
    "mf": 0,
    "upcoming": 0
   },
   "Hillsborough": {
-   "sites": 143,
-   "mf": 2,
-   "upcoming": 95
+   "sites": 55,
+   "mf": 4,
+   "upcoming": 9
   }
  }
 }

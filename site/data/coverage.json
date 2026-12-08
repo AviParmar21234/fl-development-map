@@ -15,7 +15,7 @@
   "ok": false,
   "items_raw": 0,
   "items_dev": 0,
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/coralgables/Events?%24filter=EventDate+ge+datetime%272026-06-10T00%3A00%3A00%27&%24orderby=EventDate+desc"
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/coralgables/Events?%24filter=EventDate+ge+datetime%272026-06-11T00%3A00%3A00%27&%24orderby=EventDate+desc"
  },
  {
   "source_id": "doral",
@@ -24,7 +24,7 @@
   "ok": false,
   "items_raw": 0,
   "items_dev": 0,
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/doral/Events?%24filter=EventDate+ge+datetime%272026-06-10T00%3A00%3A00%27&%24orderby=EventDate+desc"
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/doral/Events?%24filter=EventDate+ge+datetime%272026-06-11T00%3A00%3A00%27&%24orderby=EventDate+desc"
  },
  {
   "source_id": "cutler-bay",
@@ -33,14 +33,14 @@
   "ok": false,
   "items_raw": 0,
   "items_dev": 0,
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/cutlerbay/Events?%24filter=EventDate+ge+datetime%272026-06-10T00%3A00%3A00%27&%24orderby=EventDate+desc"
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/cutlerbay/Events?%24filter=EventDate+ge+datetime%272026-06-11T00%3A00%3A00%27&%24orderby=EventDate+desc"
  },
  {
   "source_id": "miami-beach",
   "name": "Miami Beach",
   "county": "Miami-Dade",
   "ok": true,
-  "items_raw": 1858,
+  "items_raw": 1860,
   "items_dev": 110,
   "error": null
  },
@@ -96,7 +96,7 @@
   "ok": false,
   "items_raw": 0,
   "items_dev": 0,
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/broward/Events?%24filter=EventDate+ge+datetime%272026-06-10T00%3A00%3A00%27&%24orderby=EventDate+desc"
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/broward/Events?%24filter=EventDate+ge+datetime%272026-06-11T00%3A00%3A00%27&%24orderby=EventDate+desc"
  },
  {
   "source_id": "fort-lauderdale",
@@ -105,7 +105,7 @@
   "ok": false,
   "items_raw": 0,
   "items_dev": 0,
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/fortlauderdale/Events?%24filter=EventDate+ge+datetime%272026-06-10T00%3A00%3A00%27&%24orderby=EventDate+desc"
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/fortlauderdale/Events?%24filter=EventDate+ge+datetime%272026-06-11T00%3A00%3A00%27&%24orderby=EventDate+desc"
  },
  {
   "source_id": "hollywood",
@@ -114,7 +114,7 @@
   "ok": false,
   "items_raw": 0,
   "items_dev": 0,
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/hollywoodfl/Events?%24filter=EventDate+ge+datetime%272026-06-10T00%3A00%3A00%27&%24orderby=EventDate+desc"
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/hollywoodfl/Events?%24filter=EventDate+ge+datetime%272026-06-11T00%3A00%3A00%27&%24orderby=EventDate+desc"
  },
  {
   "source_id": "pembroke-pines",
@@ -123,7 +123,7 @@
   "ok": false,
   "items_raw": 0,
   "items_dev": 0,
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/ppines/Events?%24filter=EventDate+ge+datetime%272026-06-10T00%3A00%3A00%27&%24orderby=EventDate+desc"
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/ppines/Events?%24filter=EventDate+ge+datetime%272026-06-11T00%3A00%3A00%27&%24orderby=EventDate+desc"
  },
  {
   "source_id": "miramar",
@@ -132,7 +132,7 @@
   "ok": false,
   "items_raw": 0,
   "items_dev": 0,
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/miramar/Events?%24filter=EventDate+ge+datetime%272026-06-10T00%3A00%3A00%27&%24orderby=EventDate+desc"
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/miramar/Events?%24filter=EventDate+ge+datetime%272026-06-11T00%3A00%3A00%27&%24orderby=EventDate+desc"
  },
  {
   "source_id": "pompano-beach",
@@ -141,7 +141,7 @@
   "ok": false,
   "items_raw": 0,
   "items_dev": 0,
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/pompano/Events?%24filter=EventDate+ge+datetime%272026-06-10T00%3A00%3A00%27&%24orderby=EventDate+desc"
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/pompano/Events?%24filter=EventDate+ge+datetime%272026-06-11T00%3A00%3A00%27&%24orderby=EventDate+desc"
  },
  {
   "source_id": "coral-springs",
@@ -177,7 +177,7 @@
   "ok": false,
   "items_raw": 0,
   "items_dev": 0,
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/pbc/Events?%24filter=EventDate+ge+datetime%272026-06-10T00%3A00%3A00%27&%24orderby=EventDate+desc"
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/pbc/Events?%24filter=EventDate+ge+datetime%272026-06-11T00%3A00%3A00%27&%24orderby=EventDate+desc"
  },
  {
   "source_id": "delray-beach",
@@ -186,7 +186,7 @@
   "ok": false,
   "items_raw": 0,
   "items_dev": 0,
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/delraybeach/Events?%24filter=EventDate+ge+datetime%272026-06-10T00%3A00%3A00%27&%24orderby=EventDate+desc"
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/delraybeach/Events?%24filter=EventDate+ge+datetime%272026-06-11T00%3A00%3A00%27&%24orderby=EventDate+desc"
  },
  {
   "source_id": "wellington",
@@ -195,7 +195,7 @@
   "ok": false,
   "items_raw": 0,
   "items_dev": 0,
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/wellington/Events?%24filter=EventDate+ge+datetime%272026-06-10T00%3A00%3A00%27&%24orderby=EventDate+desc"
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/wellington/Events?%24filter=EventDate+ge+datetime%272026-06-11T00%3A00%3A00%27&%24orderby=EventDate+desc"
  },
  {
   "source_id": "jupiter",
@@ -240,7 +240,7 @@
   "ok": false,
   "items_raw": 0,
   "items_dev": 0,
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/occompt/Events?%24filter=EventDate+ge+datetime%272026-06-10T00%3A00%3A00%27&%24orderby=EventDate+desc"
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/occompt/Events?%24filter=EventDate+ge+datetime%272026-06-11T00%3A00%3A00%27&%24orderby=EventDate+desc"
  },
  {
   "source_id": "seminole-county",
@@ -249,14 +249,14 @@
   "ok": false,
   "items_raw": 0,
   "items_dev": 0,
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/seminolecountyfl/Events?%24filter=EventDate+ge+datetime%272026-06-10T00%3A00%3A00%27&%24orderby=EventDate+desc"
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/seminolecountyfl/Events?%24filter=EventDate+ge+datetime%272026-06-11T00%3A00%3A00%27&%24orderby=EventDate+desc"
  },
  {
   "source_id": "winter-park",
   "name": "Winter Park",
   "county": "Orange",
   "ok": true,
-  "items_raw": 282,
+  "items_raw": 273,
   "items_dev": 0,
   "error": null
  },
@@ -319,8 +319,8 @@
   "name": "Altamonte Springs",
   "county": "Seminole",
   "ok": true,
-  "items_raw": 203,
-  "items_dev": 11,
+  "items_raw": 197,
+  "items_dev": 10,
   "error": null
  },
  {
@@ -330,7 +330,7 @@
   "ok": false,
   "items_raw": 0,
   "items_dev": 0,
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/hillsboroughcounty/Events?%24filter=EventDate+ge+datetime%272026-06-10T00%3A00%3A00%27&%24orderby=EventDate+desc"
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/hillsboroughcounty/Events?%24filter=EventDate+ge+datetime%272026-06-11T00%3A00%3A00%27&%24orderby=EventDate+desc"
  },
  {
   "source_id": "pinellas-county",
@@ -339,7 +339,7 @@
   "ok": false,
   "items_raw": 0,
   "items_dev": 0,
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/pinellas/Events?%24filter=EventDate+ge+datetime%272026-06-10T00%3A00%3A00%27&%24orderby=EventDate+desc"
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/pinellas/Events?%24filter=EventDate+ge+datetime%272026-06-11T00%3A00%3A00%27&%24orderby=EventDate+desc"
  },
  {
   "source_id": "clearwater",
@@ -348,7 +348,7 @@
   "ok": false,
   "items_raw": 0,
   "items_dev": 0,
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/clearwater/Events?%24filter=EventDate+ge+datetime%272026-06-10T00%3A00%3A00%27&%24orderby=EventDate+desc"
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/clearwater/Events?%24filter=EventDate+ge+datetime%272026-06-11T00%3A00%3A00%27&%24orderby=EventDate+desc"
  },
  {
   "source_id": "pinellas-park",
@@ -357,7 +357,7 @@
   "ok": false,
   "items_raw": 0,
   "items_dev": 0,
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/pinellaspark/Events?%24filter=EventDate+ge+datetime%272026-06-10T00%3A00%3A00%27&%24orderby=EventDate+desc"
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/pinellaspark/Events?%24filter=EventDate+ge+datetime%272026-06-11T00%3A00%3A00%27&%24orderby=EventDate+desc"
  },
  {
   "source_id": "polk-county",
@@ -366,24 +366,24 @@
   "ok": false,
   "items_raw": 0,
   "items_dev": 0,
-  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/polkcountyfl/Events?%24filter=EventDate+ge+datetime%272026-06-10T00%3A00%3A00%27&%24orderby=EventDate+desc"
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://webapi.legistar.com/v1/polkcountyfl/Events?%24filter=EventDate+ge+datetime%272026-06-11T00%3A00%3A00%27&%24orderby=EventDate+desc"
  },
  {
   "source_id": "hillsborough-dev-tracker",
   "name": "Hillsborough County Zoning Applications",
   "county": "Hillsborough",
-  "ok": true,
-  "items_raw": 159,
-  "items_dev": 91,
-  "error": null
+  "ok": false,
+  "items_raw": 0,
+  "items_dev": 0,
+  "error": "ReadTimeout: HTTPSConnectionPool(host='maps.hillsboroughcounty.org', port=443): Read timed out. (read timeout=20)"
  },
  {
   "source_id": "tampa",
   "name": "City of Tampa",
   "county": "Hillsborough",
   "ok": true,
-  "items_raw": 709,
-  "items_dev": 68,
+  "items_raw": 708,
+  "items_dev": 71,
   "error": null
  },
  {
