@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-13T01:34:41+00:00",
+ "generated_at": "2026-12-14T01:21:26+00:00",
  "totals": {
   "sources_attempted": 44,
   "sources_ok": 24,
-  "projects_mapped": 346,
+  "projects_mapped": 344,
   "projects_unmapped": 495,
-  "multifamily": 214,
-  "sites": 242,
-  "mf_sites": 29,
+  "multifamily": 212,
+  "sites": 241,
+  "mf_sites": 28,
   "upcoming_sites": 86
  },
  "counties": {
@@ -17,8 +17,8 @@
    "upcoming": 3
   },
   "Broward": {
-   "sites": 6,
-   "mf": 2,
+   "sites": 5,
+   "mf": 1,
    "upcoming": 0
   },
   "Palm Beach": {
