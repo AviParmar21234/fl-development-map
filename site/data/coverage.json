@@ -4,8 +4,8 @@
   "name": "City of Miami",
   "county": "Miami-Dade",
   "ok": true,
-  "items_raw": 317,
-  "items_dev": 23,
+  "items_raw": 0,
+  "items_dev": 0,
   "error": null
  },
  {
@@ -40,8 +40,8 @@
   "name": "Miami Beach",
   "county": "Miami-Dade",
   "ok": true,
-  "items_raw": 1650,
-  "items_dev": 96,
+  "items_raw": 1648,
+  "items_dev": 95,
   "error": null
  },
  {
@@ -202,7 +202,7 @@
   "name": "Jupiter",
   "county": "Palm Beach",
   "ok": true,
-  "items_raw": 221,
+  "items_raw": 219,
   "items_dev": 12,
   "error": null
  },

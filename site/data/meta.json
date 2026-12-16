@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-16T04:43:28+00:00",
+ "generated_at": "2026-12-16T19:54:07+00:00",
  "totals": {
   "sources_attempted": 44,
   "sources_ok": 24,
-  "projects_mapped": 341,
-  "projects_unmapped": 485,
-  "multifamily": 215,
-  "sites": 239,
-  "mf_sites": 33,
+  "projects_mapped": 323,
+  "projects_unmapped": 479,
+  "multifamily": 206,
+  "sites": 225,
+  "mf_sites": 26,
   "upcoming_sites": 72
  },
  "counties": {
   "Miami-Dade": {
-   "sites": 49,
-   "mf": 20,
+   "sites": 35,
+   "mf": 13,
    "upcoming": 3
   },
   "Broward": {
