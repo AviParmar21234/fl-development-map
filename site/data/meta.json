@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-17T16:04:15+00:00",
+ "generated_at": "2026-12-18T16:09:45+00:00",
  "totals": {
   "sources_attempted": 44,
-  "sources_ok": 19,
-  "projects_mapped": 269,
-  "projects_unmapped": 284,
-  "multifamily": 139,
-  "sites": 209,
-  "mf_sites": 19,
+  "sources_ok": 24,
+  "projects_mapped": 323,
+  "projects_unmapped": 479,
+  "multifamily": 206,
+  "sites": 225,
+  "mf_sites": 26,
   "upcoming_sites": 68
  },
  "counties": {
   "Miami-Dade": {
-   "sites": 21,
-   "mf": 6,
+   "sites": 35,
+   "mf": 13,
    "upcoming": 3
   },
   "Broward": {
@@ -33,6 +33,11 @@
   },
   "Osceola": {
    "sites": 6,
+   "mf": 0,
+   "upcoming": 0
+  },
+  "Seminole": {
+   "sites": 2,
    "mf": 0,
    "upcoming": 0
   },
