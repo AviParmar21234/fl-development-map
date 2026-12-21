@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T15:37:42+00:00",
+ "generated_at": "2026-12-21T19:26:10+00:00",
  "totals": {
   "sources_attempted": 44,
   "sources_ok": 25,
-  "projects_mapped": 311,
-  "projects_unmapped": 477,
-  "multifamily": 203,
+  "projects_mapped": 307,
+  "projects_unmapped": 473,
+  "multifamily": 200,
   "sites": 221,
   "mf_sites": 25,
   "upcoming_sites": 73
