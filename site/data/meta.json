@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-21T19:26:10+00:00",
+ "generated_at": "2026-12-22T17:14:53+00:00",
  "totals": {
   "sources_attempted": 44,
   "sources_ok": 25,
-  "projects_mapped": 307,
-  "projects_unmapped": 473,
-  "multifamily": 200,
-  "sites": 221,
+  "projects_mapped": 306,
+  "projects_unmapped": 463,
+  "multifamily": 193,
+  "sites": 222,
   "mf_sites": 25,
-  "upcoming_sites": 73
+  "upcoming_sites": 77
  },
  "counties": {
   "Miami-Dade": {
-   "sites": 35,
+   "sites": 36,
    "mf": 13,
-   "upcoming": 3
+   "upcoming": 4
   },
   "Broward": {
    "sites": 5,
@@ -44,7 +44,7 @@
   "Hillsborough": {
    "sites": 130,
    "mf": 4,
-   "upcoming": 70
+   "upcoming": 73
   }
  }
 }
