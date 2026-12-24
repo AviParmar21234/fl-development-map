@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-23T17:02:43+00:00",
+ "generated_at": "2026-12-24T16:49:05+00:00",
  "totals": {
   "sources_attempted": 44,
   "sources_ok": 25,
   "projects_mapped": 299,
-  "projects_unmapped": 435,
-  "multifamily": 177,
+  "projects_unmapped": 434,
+  "multifamily": 176,
   "sites": 222,
   "mf_sites": 25,
-  "upcoming_sites": 77
+  "upcoming_sites": 78
  },
  "counties": {
   "Miami-Dade": {
@@ -44,7 +44,7 @@
   "Hillsborough": {
    "sites": 130,
    "mf": 4,
-   "upcoming": 73
+   "upcoming": 74
   }
  }
 }
