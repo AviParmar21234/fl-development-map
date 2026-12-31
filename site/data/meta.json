@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-30T20:24:08+00:00",
+ "generated_at": "2026-12-31T17:37:15+00:00",
  "totals": {
   "sources_attempted": 44,
   "sources_ok": 25,
-  "projects_mapped": 298,
-  "projects_unmapped": 427,
-  "multifamily": 176,
-  "sites": 221,
-  "mf_sites": 25,
-  "upcoming_sites": 79
+  "projects_mapped": 297,
+  "projects_unmapped": 438,
+  "multifamily": 177,
+  "sites": 219,
+  "mf_sites": 24,
+  "upcoming_sites": 83
  },
  "counties": {
   "Miami-Dade": {
@@ -17,8 +17,8 @@
    "upcoming": 4
   },
   "Broward": {
-   "sites": 5,
-   "mf": 1,
+   "sites": 4,
+   "mf": 0,
    "upcoming": 0
   },
   "Palm Beach": {
@@ -27,9 +27,9 @@
    "upcoming": 0
   },
   "Orange": {
-   "sites": 40,
+   "sites": 38,
    "mf": 7,
-   "upcoming": 0
+   "upcoming": 3
   },
   "Osceola": {
    "sites": 6,
@@ -37,9 +37,9 @@
    "upcoming": 0
   },
   "Hillsborough": {
-   "sites": 131,
+   "sites": 132,
    "mf": 4,
-   "upcoming": 75
+   "upcoming": 76
   }
  }
 }
